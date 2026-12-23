@@ -9,6 +9,7 @@ format :
 
 test :
 	#test
+	python -m pytest -vv --cov=mylib test_logic.py
 
 lint : 
 	#lint
