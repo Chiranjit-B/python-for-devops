@@ -5,6 +5,7 @@ install :
 
 format :
 	#format commands
+	black .
 
 test :
 	#test
