@@ -17,4 +17,7 @@ lint :
 deploy :
 	#deploy
 
+build :
+	#build container
+
 all : install test deploy
