@@ -10,6 +10,10 @@ format :
 test :
 	#test
 
+lint : 
+	#lint
+	pylint --disable=R,C *.py mylib/*.py
+
 deploy :
 	#deploy
 
